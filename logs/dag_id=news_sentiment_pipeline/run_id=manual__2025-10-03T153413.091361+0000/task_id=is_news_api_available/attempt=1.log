@@ -1,0 +1,21 @@
+[2025-10-03T15:34:14.241+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-03T15:34:14.282+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available manual__2025-10-03T15:34:13.091361+00:00 [queued]>
+[2025-10-03T15:34:14.305+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available manual__2025-10-03T15:34:13.091361+00:00 [queued]>
+[2025-10-03T15:34:14.306+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 3
+[2025-10-03T15:34:14.343+0000] {taskinstance.py:2888} INFO - Executing <Task(HttpSensor): is_news_api_available> on 2025-10-03 15:34:13.091361+00:00
+[2025-10-03T15:34:14.360+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'news_sentiment_pipeline', 'is_news_api_available', 'manual__2025-10-03T15:34:13.091361+00:00', '--job-id', '67', '--raw', '--subdir', 'DAGS_FOLDER/news_sentiment_pipeline.py', '--cfg-path', '/tmp/tmp38krzo6_']
+[2025-10-03T15:34:14.368+0000] {standard_task_runner.py:105} INFO - Job 67: Subtask is_news_api_available
+[2025-10-03T15:34:14.372+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=347) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-03T15:34:14.375+0000] {standard_task_runner.py:72} INFO - Started process 354 to run task
+[2025-10-03T15:34:14.472+0000] {task_command.py:467} INFO - Running <TaskInstance: news_sentiment_pipeline.is_news_api_available manual__2025-10-03T15:34:13.091361+00:00 [running]> on host ebb23db05403
+[2025-10-03T15:34:14.650+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-eng' AIRFLOW_CTX_DAG_ID='news_sentiment_pipeline' AIRFLOW_CTX_TASK_ID='is_news_api_available' AIRFLOW_CTX_EXECUTION_DATE='2025-10-03T15:34:13.091361+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-03T15:34:13.091361+00:00'
+[2025-10-03T15:34:14.652+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-03T15:34:14.682+0000] {baseoperator.py:405} WARNING - HttpSensor.execute cannot be called outside TaskInstance!
+[2025-10-03T15:34:14.701+0000] {http.py:137} INFO - Poking: /v2/top-headlines
+[2025-10-03T15:34:14.720+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:34:15.443+0000] {base.py:336} INFO - Success criteria met. Exiting.
+[2025-10-03T15:34:15.468+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-03T15:34:15.469+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=news_sentiment_pipeline, task_id=is_news_api_available, run_id=manual__2025-10-03T15:34:13.091361+00:00, execution_date=20251003T153413, start_date=20251003T153414, end_date=20251003T153415
+[2025-10-03T15:34:15.558+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-03T15:34:15.594+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-03T15:34:15.598+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

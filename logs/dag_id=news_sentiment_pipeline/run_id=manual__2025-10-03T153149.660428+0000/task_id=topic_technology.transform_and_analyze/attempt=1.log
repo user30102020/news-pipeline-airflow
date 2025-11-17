@@ -1,0 +1,18 @@
+[2025-10-03T15:31:51.246+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-03T15:31:51.280+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_sentiment_pipeline.topic_technology.transform_and_analyze manual__2025-10-03T15:31:49.660428+00:00 [queued]>
+[2025-10-03T15:31:51.294+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_sentiment_pipeline.topic_technology.transform_and_analyze manual__2025-10-03T15:31:49.660428+00:00 [queued]>
+[2025-10-03T15:31:51.295+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 3
+[2025-10-03T15:31:51.319+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): topic_technology.transform_and_analyze> on 2025-10-03 15:31:49.660428+00:00
+[2025-10-03T15:31:51.333+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'news_sentiment_pipeline', 'topic_technology.transform_and_analyze', 'manual__2025-10-03T15:31:49.660428+00:00', '--job-id', '52', '--raw', '--subdir', 'DAGS_FOLDER/news_sentiment_pipeline.py', '--cfg-path', '/tmp/tmp80kvm_23']
+[2025-10-03T15:31:51.339+0000] {standard_task_runner.py:105} INFO - Job 52: Subtask topic_technology.transform_and_analyze
+[2025-10-03T15:31:51.341+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=283) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-03T15:31:51.343+0000] {standard_task_runner.py:72} INFO - Started process 288 to run task
+[2025-10-03T15:31:51.433+0000] {task_command.py:467} INFO - Running <TaskInstance: news_sentiment_pipeline.topic_technology.transform_and_analyze manual__2025-10-03T15:31:49.660428+00:00 [running]> on host ebb23db05403
+[2025-10-03T15:31:51.586+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-eng' AIRFLOW_CTX_DAG_ID='news_sentiment_pipeline' AIRFLOW_CTX_TASK_ID='topic_technology.transform_and_analyze' AIRFLOW_CTX_EXECUTION_DATE='2025-10-03T15:31:49.660428+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-03T15:31:49.660428+00:00'
+[2025-10-03T15:31:51.587+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-03T15:31:51.634+0000] {news_sentiment_pipeline.py:143} INFO - Аналитика по теме 'technology': 0 записей
+[2025-10-03T15:31:51.635+0000] {python.py:240} INFO - Done. Returned value was: []
+[2025-10-03T15:31:51.671+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-03T15:31:51.672+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=news_sentiment_pipeline, task_id=topic_technology.transform_and_analyze, run_id=manual__2025-10-03T15:31:49.660428+00:00, execution_date=20251003T153149, start_date=20251003T153151, end_date=20251003T153151
+[2025-10-03T15:31:51.722+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-03T15:31:51.739+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

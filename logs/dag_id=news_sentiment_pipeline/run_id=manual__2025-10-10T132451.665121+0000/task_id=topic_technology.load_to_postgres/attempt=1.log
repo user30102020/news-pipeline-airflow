@@ -1,0 +1,20 @@
+[2025-10-10T13:25:03.122+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-10T13:25:03.143+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_sentiment_pipeline.topic_technology.load_to_postgres manual__2025-10-10T13:24:51.665121+00:00 [queued]>
+[2025-10-10T13:25:03.152+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_sentiment_pipeline.topic_technology.load_to_postgres manual__2025-10-10T13:24:51.665121+00:00 [queued]>
+[2025-10-10T13:25:03.170+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 3
+[2025-10-10T13:25:03.183+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): topic_technology.load_to_postgres> on 2025-10-10 13:24:51.665121+00:00
+[2025-10-10T13:25:03.192+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'news_sentiment_pipeline', 'topic_technology.load_to_postgres', 'manual__2025-10-10T13:24:51.665121+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/news_sentiment_pipeline.py', '--cfg-path', '/tmp/tmp2_9z2c27']
+[2025-10-10T13:25:03.195+0000] {standard_task_runner.py:105} INFO - Job 7: Subtask topic_technology.load_to_postgres
+[2025-10-10T13:25:03.195+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-10T13:25:03.196+0000] {standard_task_runner.py:72} INFO - Started process 235 to run task
+[2025-10-10T13:25:03.260+0000] {task_command.py:467} INFO - Running <TaskInstance: news_sentiment_pipeline.topic_technology.load_to_postgres manual__2025-10-10T13:24:51.665121+00:00 [running]> on host 6a9b0e9eee90
+[2025-10-10T13:25:03.426+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-eng' AIRFLOW_CTX_DAG_ID='news_sentiment_pipeline' AIRFLOW_CTX_TASK_ID='topic_technology.load_to_postgres' AIRFLOW_CTX_EXECUTION_DATE='2025-10-10T13:24:51.665121+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-10T13:24:51.665121+00:00'
+[2025-10-10T13:25:03.428+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-10T13:25:03.466+0000] {base.py:84} INFO - Retrieving connection 'postgres_default'
+[2025-10-10T13:25:03.512+0000] {news_sentiment_pipeline.py:169} INFO - Загружено в Postgres по теме 'technology': 48 строк
+[2025-10-10T13:25:03.513+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-10-10T13:25:03.527+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-10T13:25:03.528+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=news_sentiment_pipeline, task_id=topic_technology.load_to_postgres, run_id=manual__2025-10-10T13:24:51.665121+00:00, execution_date=20251010T132451, start_date=20251010T132503, end_date=20251010T132503
+[2025-10-10T13:25:03.573+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-10T13:25:03.600+0000] {taskinstance.py:3900} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-10T13:25:03.620+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

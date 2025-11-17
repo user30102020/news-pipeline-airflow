@@ -1,0 +1,42 @@
+[2025-10-10T12:22:14.978+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-10T12:22:14.998+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [queued]>
+[2025-10-10T12:22:15.007+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [queued]>
+[2025-10-10T12:22:15.025+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 3
+[2025-10-10T12:22:15.037+0000] {taskinstance.py:2888} INFO - Executing <Task(HttpSensor): is_news_api_available> on 2025-10-09 00:00:00+00:00
+[2025-10-10T12:22:15.051+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'news_sentiment_pipeline', 'is_news_api_available', 'scheduled__2025-10-09T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/news_sentiment_pipeline.py', '--cfg-path', '/tmp/tmptcq4o991']
+[2025-10-10T12:22:15.055+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=239) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-10T12:22:15.056+0000] {standard_task_runner.py:105} INFO - Job 3: Subtask is_news_api_available
+[2025-10-10T12:22:15.056+0000] {standard_task_runner.py:72} INFO - Started process 240 to run task
+[2025-10-10T12:22:15.143+0000] {task_command.py:467} INFO - Running <TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [running]> on host c0c4f0a10d20
+[2025-10-10T12:22:15.278+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-eng' AIRFLOW_CTX_DAG_ID='news_sentiment_pipeline' AIRFLOW_CTX_TASK_ID='is_news_api_available' AIRFLOW_CTX_EXECUTION_DATE='2025-10-09T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-09T00:00:00+00:00'
+[2025-10-10T12:22:15.279+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-10T12:22:15.306+0000] {baseoperator.py:405} WARNING - HttpSensor.execute cannot be called outside TaskInstance!
+[2025-10-10T12:22:15.319+0000] {http.py:137} INFO - Poking: /v2/top-headlines
+[2025-10-10T12:22:15.332+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-10T12:22:20.083+0000] {base.py:336} INFO - Success criteria met. Exiting.
+[2025-10-10T12:22:20.099+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-10T12:22:20.100+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=news_sentiment_pipeline, task_id=is_news_api_available, run_id=scheduled__2025-10-09T00:00:00+00:00, execution_date=20251009T000000, start_date=20251010T122214, end_date=20251010T122220
+[2025-10-10T12:22:20.122+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-10T12:22:20.156+0000] {taskinstance.py:3900} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-10-10T12:22:20.177+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2025-10-10T13:24:51.381+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-10T13:24:51.403+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [queued]>
+[2025-10-10T13:24:51.412+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [queued]>
+[2025-10-10T13:24:51.413+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 3
+[2025-10-10T13:24:51.445+0000] {taskinstance.py:2888} INFO - Executing <Task(HttpSensor): is_news_api_available> on 2025-10-09 00:00:00+00:00
+[2025-10-10T13:24:51.458+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'news_sentiment_pipeline', 'is_news_api_available', 'scheduled__2025-10-09T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/news_sentiment_pipeline.py', '--cfg-path', '/tmp/tmph0yx9q3n']
+[2025-10-10T13:24:51.461+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=219) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-10T13:24:51.462+0000] {standard_task_runner.py:105} INFO - Job 2: Subtask is_news_api_available
+[2025-10-10T13:24:51.462+0000] {standard_task_runner.py:72} INFO - Started process 220 to run task
+[2025-10-10T13:24:51.541+0000] {task_command.py:467} INFO - Running <TaskInstance: news_sentiment_pipeline.is_news_api_available scheduled__2025-10-09T00:00:00+00:00 [running]> on host 6a9b0e9eee90
+[2025-10-10T13:24:51.658+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-eng' AIRFLOW_CTX_DAG_ID='news_sentiment_pipeline' AIRFLOW_CTX_TASK_ID='is_news_api_available' AIRFLOW_CTX_EXECUTION_DATE='2025-10-09T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-09T00:00:00+00:00'
+[2025-10-10T13:24:51.661+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-10T13:24:51.696+0000] {baseoperator.py:405} WARNING - HttpSensor.execute cannot be called outside TaskInstance!
+[2025-10-10T13:24:51.707+0000] {http.py:137} INFO - Poking: /v2/top-headlines
+[2025-10-10T13:24:51.719+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-10T13:24:58.825+0000] {base.py:336} INFO - Success criteria met. Exiting.
+[2025-10-10T13:24:58.841+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-10T13:24:58.842+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=news_sentiment_pipeline, task_id=is_news_api_available, run_id=scheduled__2025-10-09T00:00:00+00:00, execution_date=20251009T000000, start_date=20251010T132451, end_date=20251010T132458
+[2025-10-10T13:24:58.922+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-10T13:24:58.953+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-10T13:24:58.955+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

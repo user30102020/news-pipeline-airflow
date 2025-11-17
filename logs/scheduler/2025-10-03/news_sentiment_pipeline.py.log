@@ -1,0 +1,644 @@
+[2025-10-03T13:53:00.355+0000] {processor.py:186} INFO - Started process (PID=189) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:00.357+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:53:00.360+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:00.359+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:00.501+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:00.501+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:53:00.518+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:00.590+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:00.589+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:53:00.641+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:00.641+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-02 00:00:00+00:00, run_after=2025-10-03 00:00:00+00:00
+[2025-10-03T13:53:00.676+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.330 seconds
+[2025-10-03T13:53:30.980+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:30.981+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:53:30.985+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:30.984+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:31.057+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:31.056+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:53:31.071+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:53:31.127+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:31.126+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:53:31.188+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:53:31.187+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T13:53:31.253+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.282 seconds
+[2025-10-03T13:54:01.640+0000] {processor.py:186} INFO - Started process (PID=232) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:01.644+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:54:01.655+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:01.654+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:01.770+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:01.769+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:54:01.792+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:01.854+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:01.853+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:54:01.913+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:01.912+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T13:54:01.962+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.335 seconds
+[2025-10-03T13:54:32.138+0000] {processor.py:186} INFO - Started process (PID=240) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:32.140+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:54:32.145+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:32.144+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:32.227+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:32.226+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:54:32.242+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:54:32.294+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:32.294+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:54:32.342+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:54:32.341+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T13:54:32.377+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.250 seconds
+[2025-10-03T13:55:02.677+0000] {processor.py:186} INFO - Started process (PID=257) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:02.679+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:55:02.684+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:02.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:02.768+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:02.767+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:55:02.789+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:02.843+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:02.842+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:55:02.889+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:02.888+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T13:55:02.925+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.258 seconds
+[2025-10-03T13:55:33.263+0000] {processor.py:186} INFO - Started process (PID=262) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:33.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T13:55:33.269+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:33.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:33.341+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:33.341+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T13:55:33.355+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T13:55:33.402+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:33.401+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T13:55:33.451+0000] {logging_mixin.py:190} INFO - [2025-10-03T13:55:33.451+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T13:55:33.487+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.241 seconds
+[2025-10-03T14:37:02.822+0000] {processor.py:186} INFO - Started process (PID=267) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:02.831+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:37:02.891+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:02.890+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:03.369+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:03.368+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:37:03.432+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:03.624+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:03.614+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:37:03.790+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:03.789+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:37:04.035+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 1.234 seconds
+[2025-10-03T14:37:34.236+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:34.238+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:37:34.241+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:34.240+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:34.321+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:34.321+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:37:34.338+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:37:34.390+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:34.389+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:37:34.437+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:37:34.436+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:37:34.491+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.264 seconds
+[2025-10-03T14:38:04.728+0000] {processor.py:186} INFO - Started process (PID=277) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:04.730+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:38:04.733+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:04.732+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:04.880+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:04.880+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:38:04.915+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:05.021+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:05.021+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:38:05.074+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:05.074+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:38:05.107+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.391 seconds
+[2025-10-03T14:38:35.186+0000] {processor.py:186} INFO - Started process (PID=282) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:35.188+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:38:35.191+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:35.190+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:35.266+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:35.265+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:38:35.282+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:38:35.331+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:35.330+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:38:35.376+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:38:35.375+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:38:35.410+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.232 seconds
+[2025-10-03T14:39:05.697+0000] {processor.py:186} INFO - Started process (PID=287) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:05.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:39:05.703+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:05.703+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:05.784+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:05.784+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:39:05.797+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:05.843+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:05.843+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:39:05.883+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:05.883+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:39:05.940+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.251 seconds
+[2025-10-03T14:39:36.292+0000] {processor.py:186} INFO - Started process (PID=292) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:36.294+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:39:36.297+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:36.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:36.364+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:36.363+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:39:36.378+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:39:36.425+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:36.425+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:39:36.468+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:39:36.468+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:39:36.506+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.223 seconds
+[2025-10-03T14:40:06.609+0000] {processor.py:186} INFO - Started process (PID=297) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:06.610+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:40:06.613+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:06.613+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:06.679+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:06.678+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:40:06.696+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:06.741+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:06.741+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:40:06.784+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:06.783+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:40:06.837+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.237 seconds
+[2025-10-03T14:40:37.115+0000] {processor.py:186} INFO - Started process (PID=302) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:37.116+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:40:37.120+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:37.120+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:37.193+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:37.193+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:40:37.206+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:40:37.252+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:37.252+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:40:37.329+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:40:37.329+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:40:37.362+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.256 seconds
+[2025-10-03T14:41:07.478+0000] {processor.py:186} INFO - Started process (PID=307) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:07.480+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:41:07.484+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:07.483+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:07.557+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:07.557+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:41:07.572+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:07.620+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:07.620+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:41:07.666+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:07.665+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:41:07.703+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.234 seconds
+[2025-10-03T14:41:37.951+0000] {processor.py:186} INFO - Started process (PID=312) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:37.952+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:41:37.957+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:37.957+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:38.024+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:38.024+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:41:38.038+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:41:38.082+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:38.082+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:41:38.127+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:41:38.127+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:41:38.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.240 seconds
+[2025-10-03T14:42:08.334+0000] {processor.py:186} INFO - Started process (PID=317) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:08.338+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:42:08.348+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:08.347+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:08.427+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:08.426+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:42:08.442+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:08.520+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:08.520+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:42:08.558+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:08.558+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:42:08.613+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.290 seconds
+[2025-10-03T14:42:38.778+0000] {processor.py:186} INFO - Started process (PID=322) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:38.780+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:42:38.783+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:38.783+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:38.854+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:38.853+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:42:38.869+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:42:38.925+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:38.925+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:42:38.970+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:42:38.969+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:42:39.025+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.257 seconds
+[2025-10-03T14:43:09.343+0000] {processor.py:186} INFO - Started process (PID=327) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:09.345+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:43:09.349+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:09.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:09.418+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:09.417+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:43:09.434+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:09.481+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:09.481+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:43:09.521+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:09.521+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:43:09.580+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.249 seconds
+[2025-10-03T14:43:39.652+0000] {processor.py:186} INFO - Started process (PID=332) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:39.654+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:43:39.657+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:39.657+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:39.732+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:39.731+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:43:39.754+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:43:39.803+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:39.802+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:43:39.853+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:43:39.853+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:43:39.889+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.245 seconds
+[2025-10-03T14:44:10.255+0000] {processor.py:186} INFO - Started process (PID=337) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:10.256+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:44:10.261+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:10.260+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:10.349+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:10.348+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:44:10.368+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:10.414+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:10.414+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:44:10.460+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:10.459+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:44:10.501+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.256 seconds
+[2025-10-03T14:44:40.783+0000] {processor.py:186} INFO - Started process (PID=342) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:40.787+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:44:40.792+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:40.791+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:40.861+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:40.861+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:44:40.880+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:44:40.946+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:40.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:44:40.993+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:44:40.992+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:44:41.027+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.258 seconds
+[2025-10-03T14:45:11.206+0000] {processor.py:186} INFO - Started process (PID=347) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:11.207+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:45:11.212+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:11.211+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:11.368+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:11.368+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:45:11.391+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:11.443+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:11.442+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:45:11.490+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:11.490+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:45:11.533+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.361 seconds
+[2025-10-03T14:45:41.656+0000] {processor.py:186} INFO - Started process (PID=352) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:41.657+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:45:41.661+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:41.660+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:41.730+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:41.730+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:45:41.747+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:45:41.795+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:41.794+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:45:41.845+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:45:41.845+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:45:41.878+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.231 seconds
+[2025-10-03T14:46:12.164+0000] {processor.py:186} INFO - Started process (PID=357) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:12.166+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:46:12.170+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:12.170+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:12.254+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:12.254+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:46:12.270+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:12.327+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:12.327+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:46:12.373+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:12.372+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:46:12.433+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.280 seconds
+[2025-10-03T14:46:42.557+0000] {processor.py:186} INFO - Started process (PID=362) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:42.559+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:46:42.562+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:42.562+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:42.630+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:42.630+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:46:42.644+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:46:42.689+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:42.688+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:46:42.730+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:46:42.729+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:46:42.760+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.212 seconds
+[2025-10-03T14:47:13.068+0000] {processor.py:186} INFO - Started process (PID=367) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:13.070+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:47:13.073+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:13.073+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:13.146+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:13.145+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:47:13.164+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:13.219+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:13.219+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:47:13.260+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:13.260+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:47:13.309+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.251 seconds
+[2025-10-03T14:47:43.375+0000] {processor.py:186} INFO - Started process (PID=372) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:43.377+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:47:43.380+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:43.379+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:43.446+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:43.445+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:47:43.459+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:47:43.506+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:43.505+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:47:43.548+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:47:43.547+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:47:43.613+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.246 seconds
+[2025-10-03T14:48:13.936+0000] {processor.py:186} INFO - Started process (PID=377) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:13.937+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:48:13.942+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:13.941+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:14.054+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:14.053+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:48:14.083+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:14.141+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:14.140+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:48:14.197+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:14.197+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:48:14.249+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.322 seconds
+[2025-10-03T14:48:44.697+0000] {processor.py:186} INFO - Started process (PID=382) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:44.698+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:48:44.702+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:44.701+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:44.775+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:44.775+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:48:44.789+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:48:44.836+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:44.836+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:48:44.878+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:48:44.878+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:48:44.942+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.255 seconds
+[2025-10-03T14:49:15.291+0000] {processor.py:186} INFO - Started process (PID=387) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:15.293+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:49:15.299+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:15.298+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:15.409+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:15.409+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:49:15.424+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:15.472+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:15.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:49:15.512+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:15.512+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:49:15.549+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.293 seconds
+[2025-10-03T14:49:45.885+0000] {processor.py:186} INFO - Started process (PID=392) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:45.886+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:49:45.890+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:45.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:45.955+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:45.955+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:49:45.970+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:49:46.016+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:46.016+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:49:46.058+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:49:46.058+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:49:46.114+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.238 seconds
+[2025-10-03T14:50:16.475+0000] {processor.py:186} INFO - Started process (PID=397) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:16.476+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:50:16.480+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:16.479+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:16.552+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:16.551+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:50:16.568+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:16.617+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:16.617+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:50:16.659+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:16.659+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:50:16.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.250 seconds
+[2025-10-03T14:50:47.034+0000] {processor.py:186} INFO - Started process (PID=402) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:47.036+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T14:50:47.041+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:47.040+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:47.115+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:47.115+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T14:50:47.134+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T14:50:47.186+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:47.186+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T14:50:47.237+0000] {logging_mixin.py:190} INFO - [2025-10-03T14:50:47.237+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T14:50:47.304+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.284 seconds
+[2025-10-03T15:24:33.327+0000] {processor.py:186} INFO - Started process (PID=198) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:24:33.329+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:24:33.332+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:24:33.332+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:24:33.434+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:24:33.433+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:24:33.455+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:24:33.508+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:24:33.507+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:24:33.560+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:24:33.560+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:24:33.597+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.280 seconds
+[2025-10-03T15:25:03.895+0000] {processor.py:186} INFO - Started process (PID=203) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:03.897+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:25:03.901+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:03.900+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:03.973+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:03.973+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:25:03.988+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:04.039+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:04.038+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:25:04.086+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:04.085+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:25:04.119+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.233 seconds
+[2025-10-03T15:25:34.211+0000] {processor.py:186} INFO - Started process (PID=208) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:34.212+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:25:34.217+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:34.216+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:34.313+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:34.313+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:25:34.332+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:25:34.389+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:34.389+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:25:34.444+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:25:34.444+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:25:34.504+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.305 seconds
+[2025-10-03T15:26:04.709+0000] {processor.py:186} INFO - Started process (PID=213) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:04.710+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:26:04.715+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:04.715+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:04.789+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:04.788+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:26:04.802+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:04.860+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:04.860+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:26:04.907+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:04.906+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:26:04.963+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.266 seconds
+[2025-10-03T15:26:35.072+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:35.074+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:26:35.078+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:35.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:35.162+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:35.161+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:26:35.176+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:26:35.231+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:35.230+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:26:35.280+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:26:35.280+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:26:35.356+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.294 seconds
+[2025-10-03T15:27:05.526+0000] {processor.py:186} INFO - Started process (PID=223) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:05.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:27:05.532+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:05.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:05.605+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:05.605+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:27:05.624+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:05.678+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:05.677+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:27:05.732+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:05.732+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:27:05.800+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.285 seconds
+[2025-10-03T15:27:12.606+0000] {processor.py:186} INFO - Started process (PID=228) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:12.607+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:27:12.611+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:12.611+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:12.703+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:12.702+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:27:12.718+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:13.414+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:13.413+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:27:13.452+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:13.452+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:27:13.490+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.893 seconds
+[2025-10-03T15:27:43.816+0000] {processor.py:186} INFO - Started process (PID=233) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:43.817+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:27:43.821+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:43.820+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:43.890+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:43.890+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:27:43.904+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:27:43.948+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:43.948+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:27:43.989+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:27:43.989+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:27:44.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.227 seconds
+[2025-10-03T15:28:14.372+0000] {processor.py:186} INFO - Started process (PID=238) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:14.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:28:14.377+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:14.377+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:14.454+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:14.454+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:28:14.471+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:14.519+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:14.519+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:28:14.566+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:14.565+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:28:14.833+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.471 seconds
+[2025-10-03T15:28:45.178+0000] {processor.py:186} INFO - Started process (PID=243) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:45.180+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:28:45.183+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:45.182+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:45.260+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:45.260+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:28:45.282+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:28:45.326+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:45.326+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:28:45.578+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:28:45.577+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:28:45.606+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.438 seconds
+[2025-10-03T15:29:15.923+0000] {processor.py:186} INFO - Started process (PID=248) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:15.924+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:29:15.928+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:15.927+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:15.993+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:15.992+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:29:16.013+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:16.314+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:16.314+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:29:16.360+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:16.359+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:29:16.413+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.498 seconds
+[2025-10-03T15:29:46.784+0000] {processor.py:186} INFO - Started process (PID=253) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:46.786+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:29:46.789+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:46.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:47.147+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:47.147+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:29:47.160+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:29:47.203+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:47.203+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:29:47.246+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:29:47.245+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:29:47.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.504 seconds
+[2025-10-03T15:30:10.402+0000] {processor.py:186} INFO - Started process (PID=258) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:10.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:30:10.406+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:30:10.406+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:10.776+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:30:10.759+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/news_sentiment_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/news_sentiment_pipeline.py", line 155, in <module>
+    "on_failure_callback": slack_notify,
+                           ^^^^^^^^^^^^
+NameError: name 'slack_notify' is not defined
+[2025-10-03T15:30:10.788+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:10.820+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.426 seconds
+[2025-10-03T15:30:41.385+0000] {processor.py:186} INFO - Started process (PID=263) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:41.387+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:30:41.390+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:30:41.390+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:41.452+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:30:41.435+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/news_sentiment_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/news_sentiment_pipeline.py", line 155, in <module>
+    "on_failure_callback": slack_notify,
+                           ^^^^^^^^^^^^
+NameError: name 'slack_notify' is not defined
+[2025-10-03T15:30:41.466+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:30:41.527+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.154 seconds
+[2025-10-03T15:31:11.678+0000] {processor.py:186} INFO - Started process (PID=268) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:11.680+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:31:11.684+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:11.684+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:11.740+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:11.724+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/news_sentiment_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/news_sentiment_pipeline.py", line 155, in <module>
+    "on_failure_callback": slack_notify,
+                           ^^^^^^^^^^^^
+NameError: name 'slack_notify' is not defined
+[2025-10-03T15:31:11.750+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:11.789+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.119 seconds
+[2025-10-03T15:31:13.880+0000] {processor.py:186} INFO - Started process (PID=273) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:13.883+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:31:13.887+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:13.886+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:13.958+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:13.943+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/news_sentiment_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/news_sentiment_pipeline.py", line 149, in <module>
+    "on_failure_callback": slack_notify,
+                           ^^^^^^^^^^^^
+NameError: name 'slack_notify' is not defined
+[2025-10-03T15:31:13.969+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:14.032+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.162 seconds
+[2025-10-03T15:31:44.279+0000] {processor.py:186} INFO - Started process (PID=278) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:44.300+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:31:44.304+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:44.303+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:44.407+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:44.407+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:31:44.423+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:31:44.633+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:44.633+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:31:44.676+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:31:44.676+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:31:44.726+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.457 seconds
+[2025-10-03T15:32:15.047+0000] {processor.py:186} INFO - Started process (PID=295) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:15.049+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:32:15.051+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:15.051+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:15.119+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:15.118+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:32:15.131+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:15.176+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:15.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:32:15.213+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:15.212+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:32:15.245+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.207 seconds
+[2025-10-03T15:32:37.256+0000] {processor.py:186} INFO - Started process (PID=300) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:37.258+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:32:37.261+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:37.260+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:37.361+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:37.361+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:32:37.375+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:32:37.562+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:37.561+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:32:37.608+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:32:37.607+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:32:37.670+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.424 seconds
+[2025-10-03T15:33:07.757+0000] {processor.py:186} INFO - Started process (PID=317) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:07.759+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:33:07.762+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:07.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:07.833+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:07.833+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:33:07.851+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:07.887+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:07.886+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:33:07.932+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:07.932+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:33:07.989+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.243 seconds
+[2025-10-03T15:33:38.340+0000] {processor.py:186} INFO - Started process (PID=334) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:38.342+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:33:38.344+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:38.343+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:38.418+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:38.418+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:33:38.431+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:33:38.457+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:38.456+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:33:38.497+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:33:38.497+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:33:38.551+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.222 seconds
+[2025-10-03T15:34:08.668+0000] {processor.py:186} INFO - Started process (PID=339) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:08.670+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:34:08.673+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:08.672+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:08.759+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:08.759+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:34:08.773+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:08.803+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:08.802+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:34:08.848+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:08.847+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:34:08.886+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.230 seconds
+[2025-10-03T15:34:38.265+0000] {processor.py:186} INFO - Started process (PID=356) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:38.266+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:34:38.269+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:38.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:38.365+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:38.365+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:34:38.382+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:34:38.616+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:38.616+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:34:38.677+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:34:38.676+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:34:38.716+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.464 seconds
+[2025-10-03T15:35:09.043+0000] {processor.py:186} INFO - Started process (PID=373) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:09.045+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:35:09.049+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:09.048+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:09.113+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:09.112+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:35:09.126+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:09.169+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:09.168+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:35:09.210+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:09.209+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:35:09.269+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.238 seconds
+[2025-10-03T15:35:39.595+0000] {processor.py:186} INFO - Started process (PID=378) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:39.596+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:35:39.598+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:39.597+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:39.662+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:39.661+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:35:39.675+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:35:39.715+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:39.715+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:35:39.760+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:35:39.760+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:35:39.816+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.230 seconds
+[2025-10-03T15:36:10.154+0000] {processor.py:186} INFO - Started process (PID=383) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:10.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:36:10.158+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:10.157+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:10.220+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:10.220+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:36:10.233+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:10.278+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:10.278+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:36:10.318+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:10.317+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:36:10.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.229 seconds
+[2025-10-03T15:36:40.474+0000] {processor.py:186} INFO - Started process (PID=388) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:40.475+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:36:40.477+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:40.477+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:40.552+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:40.551+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:36:40.570+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:36:40.615+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:40.615+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:36:40.658+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:36:40.658+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:36:40.689+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.227 seconds
+[2025-10-03T15:37:10.791+0000] {processor.py:186} INFO - Started process (PID=405) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:10.794+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:37:10.796+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:10.795+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:10.871+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:10.870+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:37:10.885+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:10.926+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:10.925+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:37:10.965+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:10.964+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:37:11.017+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.235 seconds
+[2025-10-03T15:37:41.292+0000] {processor.py:186} INFO - Started process (PID=410) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:41.294+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:37:41.296+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:41.296+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:41.359+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:41.358+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:37:41.371+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:37:41.412+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:41.411+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:37:41.451+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:37:41.451+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:37:41.509+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.226 seconds
+[2025-10-03T15:38:11.610+0000] {processor.py:186} INFO - Started process (PID=415) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:11.611+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:38:11.613+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:11.613+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:11.685+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:11.685+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:38:11.704+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:11.751+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:11.750+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:38:11.788+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:11.788+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:38:11.821+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.221 seconds
+[2025-10-03T15:38:42.087+0000] {processor.py:186} INFO - Started process (PID=420) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:42.089+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:38:42.091+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:42.090+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:42.166+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:42.166+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:38:42.179+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:38:42.220+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:42.220+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:38:42.263+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:38:42.262+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:38:42.313+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.236 seconds
+[2025-10-03T15:39:12.624+0000] {processor.py:186} INFO - Started process (PID=425) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:12.626+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:39:12.628+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:12.628+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:12.699+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:12.699+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:39:12.714+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:12.756+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:12.756+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:39:12.793+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:12.793+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:39:12.822+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.215 seconds
+[2025-10-03T15:39:42.919+0000] {processor.py:186} INFO - Started process (PID=430) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:42.921+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:39:42.923+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:42.922+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:42.989+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:42.988+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:39:43.003+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:39:43.050+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:43.049+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:39:43.090+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:39:43.090+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:39:43.116+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.205 seconds
+[2025-10-03T15:40:13.368+0000] {processor.py:186} INFO - Started process (PID=435) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:13.370+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:40:13.372+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:13.371+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:13.436+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:13.435+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:40:13.453+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:13.497+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:13.496+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:40:13.535+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:13.534+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:40:13.563+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.203 seconds
+[2025-10-03T15:40:43.651+0000] {processor.py:186} INFO - Started process (PID=440) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:43.652+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:40:43.654+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:43.654+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:43.722+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:43.721+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:40:43.738+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:40:43.785+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:43.785+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:40:43.826+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:40:43.825+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:40:43.856+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.214 seconds
+[2025-10-03T15:41:14.128+0000] {processor.py:186} INFO - Started process (PID=445) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:14.130+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:41:14.132+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:14.131+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:14.200+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:14.200+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:41:14.214+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:14.262+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:14.262+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:41:14.307+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:14.306+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:41:14.337+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.217 seconds
+[2025-10-03T15:41:44.430+0000] {processor.py:186} INFO - Started process (PID=450) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:44.431+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:41:44.433+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:44.432+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:44.502+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:44.501+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:41:44.516+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:41:44.559+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:44.559+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:41:44.603+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:41:44.603+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:41:44.656+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.235 seconds
+[2025-10-03T15:42:14.903+0000] {processor.py:186} INFO - Started process (PID=455) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:14.905+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:42:14.906+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:14.906+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:14.968+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:14.968+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:42:14.983+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:15.024+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:15.024+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:42:15.063+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:15.062+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:42:15.091+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.195 seconds
+[2025-10-03T15:42:45.233+0000] {processor.py:186} INFO - Started process (PID=460) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:45.235+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:42:45.237+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:45.237+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:45.315+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:45.314+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:42:45.328+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:42:45.375+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:45.374+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:42:45.419+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:42:45.418+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:42:45.470+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.245 seconds
+[2025-10-03T15:43:15.647+0000] {processor.py:186} INFO - Started process (PID=465) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:43:15.649+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:43:15.651+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:43:15.650+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:43:15.722+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:43:15.721+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:43:15.735+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:43:15.783+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:43:15.783+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:43:15.829+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:43:15.828+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:43:15.884+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.251 seconds
+[2025-10-03T15:54:14.834+0000] {processor.py:186} INFO - Started process (PID=470) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:54:14.847+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T15:54:14.853+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:54:14.852+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:54:15.014+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:54:15.013+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T15:54:15.056+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T15:54:15.154+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:54:15.152+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T15:54:15.239+0000] {logging_mixin.py:190} INFO - [2025-10-03T15:54:15.239+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T15:54:15.310+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.515 seconds
+[2025-10-03T18:48:43.323+0000] {processor.py:186} INFO - Started process (PID=475) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:48:43.333+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T18:48:43.342+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:48:43.341+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:48:43.611+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:48:43.610+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T18:48:43.718+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:48:44.037+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:48:44.035+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T18:48:44.279+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:48:44.278+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T18:48:44.533+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 1.252 seconds
+[2025-10-03T18:49:14.951+0000] {processor.py:186} INFO - Started process (PID=480) to work on /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:49:14.953+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/news_sentiment_pipeline.py for tasks to queue
+[2025-10-03T18:49:14.955+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:49:14.954+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:49:15.045+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:49:15.044+0000] {base.py:84} INFO - Retrieving connection 'news_api'
+[2025-10-03T18:49:15.062+0000] {processor.py:925} INFO - DAG(s) 'news_sentiment_pipeline' retrieved from /opt/airflow/dags/news_sentiment_pipeline.py
+[2025-10-03T18:49:15.129+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:49:15.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-03T18:49:15.177+0000] {logging_mixin.py:190} INFO - [2025-10-03T18:49:15.177+0000] {dag.py:4180} INFO - Setting next_dagrun for news_sentiment_pipeline to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-03T18:49:15.211+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/news_sentiment_pipeline.py took 0.274 seconds
